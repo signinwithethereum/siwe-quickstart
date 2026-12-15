@@ -1,4 +1,5 @@
-import { SiweMessage, SiweError } from '@signinwithethereum/siwe'
+import { SiweError } from '@signinwithethereum/siwe'
+import { parseSignedSiwe } from '@/lib/signed-siwe'
 import { getSession } from '@/lib/session'
 import '@/lib/siwe' // ensure SIWE is configured
 
@@ -18,7 +19,7 @@ export async function POST(request: Request) {
   }
 
   try {
-    const siweMessage = new SiweMessage(message)
+    const siweMessage = parseSignedSiwe(message)
 
     const { data } = await siweMessage.verify({
       signature,
