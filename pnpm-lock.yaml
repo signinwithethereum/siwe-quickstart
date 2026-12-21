@@ -8,8 +8,8 @@ importers:
   .:
     dependencies:
       '@signinwithethereum/siwe':
-        specifier: ^4.1.0
-        version: 4.1.0(viem@2.47.6(typescript@6.0.2)(zod@3.25.76))
+        specifier: ^4.2.2
+        version: 4.2.2(viem@2.47.6(typescript@6.0.2)(zod@3.25.76))
       '@tanstack/react-query':
         specifier: ^5.95.2
         version: 5.95.2(react@19.2.4)
@@ -868,16 +868,16 @@ packages:
         integrity: sha512-+lF0BbLiJNwVlev4eKelw1WWLaiKXw7sSl8T6FvBlWkdX+94aGJ4o8XjUdlyhTCjd8c+B3KT3JfS8P0bLRNU6A==,
       }
 
-  '@signinwithethereum/siwe-parser@4.1.0':
+  '@signinwithethereum/siwe-parser@4.2.2':
     resolution:
       {
-        integrity: sha512-aS+bU5QpTQgMpC6HjQHuKJpltUrkyGUVNuhuBLARa39wF1B+m05/4bgnf2qrEcgQONfU36A2Nbn3ibmwhHkc2Q==,
+        integrity: sha512-Cs9gQH7B9vn10OYg6xLjSsYERCNVfoJ7td+y38hVg6wykfsamGSd1im/ipYX+keBRV5RGMgPlfah2XMU7Egz5Q==,
       }
 
-  '@signinwithethereum/siwe@4.1.0':
+  '@signinwithethereum/siwe@4.2.2':
     resolution:
       {
-        integrity: sha512-NT56M82i+A2uBU++F9PSBvEYPcjUV3BdClRVojWt3cbe7WizIVH1wi2qKJJR570RLHZvr8q1gUf0E90WymlMeA==,
+        integrity: sha512-RoRaTYE5YNQB3BeRfXtwGvjiZkUvDgxtEK1dMnH9XZyaaeMjKC421Rcj1HfJb1C1YThG3mq14EAb/prLt/AbjA==,
       }
     peerDependencies:
       ethers: ^5.7.0 || ^6.13.0
@@ -5657,14 +5657,14 @@ snapshots:
       '@noble/hashes': 1.8.0
       '@scure/base': 1.2.6
 
-  '@signinwithethereum/siwe-parser@4.1.0':
+  '@signinwithethereum/siwe-parser@4.2.2':
     dependencies:
       '@noble/hashes': 1.8.0
       apg-js: 4.4.0
 
-  '@signinwithethereum/siwe@4.1.0(viem@2.47.6(typescript@6.0.2)(zod@3.25.76))':
+  '@signinwithethereum/siwe@4.2.2(viem@2.47.6(typescript@6.0.2)(zod@3.25.76))':
     dependencies:
-      '@signinwithethereum/siwe-parser': 4.1.0
+      '@signinwithethereum/siwe-parser': 4.2.2
     optionalDependencies:
       viem: 2.47.6(typescript@6.0.2)(zod@3.25.76)
 
